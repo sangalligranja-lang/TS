@@ -9,7 +9,7 @@ __pycache__/
 venv/
 env/
 
-# PyInstaller build artifacts
+# PyInstaller
 build/
 dist/
 *.spec.bak
@@ -24,11 +24,9 @@ dist/
 .DS_Store
 Thumbs.db
 
-# Logs and data
+# Logs / data
 *.log
-sample_data/
 output/
 *.xlsx
 *.csv
-!sample.json
 .preview/
